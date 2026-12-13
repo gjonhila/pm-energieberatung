@@ -1,0 +1,66 @@
+import { db, getMeta, setMeta, type Op } from '../data/db';
+import { initGeraet, spieleEin } from '../data/store';
+import type { Transport } from './transport';
+
+/**
+ * Sync über Änderungsdateien (Konzept Option A):
+ *   <Sync-Ordner>/geraete/<geräte-id>/<erste-seq>-<letzte-seq>.json
+ * Jedes Gerät schreibt nur in seinen eigenen Ordner und liest die Ordner der anderen.
+ * Die lokale Datenbank selbst liegt nie auf OneDrive.
+ */
+const WURZEL = 'geraete';
+const pad = (n: number) => String(n).padStart(10, '0');
+
+export interface SyncErgebnis {
+  gesendet: number;
+  empfangen: number;
+  geaendert: number;
+  zeit: string;
+}
+
+export async function synchronisiere(t: Transport, geraeteName = ''): Promise<SyncErgebnis> {
+  const ich = await initGeraet();
+
+  // 1) eigene neue Ops hochladen
+  const bisher = await getMeta<number>('gesendetBis', 0);
+  const neue = await db.ops.where('seq').above(bisher).toArray();
+  if (neue.length) {
+    const erste = neue[0].seq!;
+    const letzte = neue[neue.length - 1].seq!;
+    const inhalt = JSON.stringify({
+      format: 'pm-sync',
+      version: 1,
+      geraet: ich,
+      ops: neue.map(({ seq, ...o }) => o),
+    });
+    await t.schreibe(`${WURZEL}/${ich}/${pad(erste)}-${pad(letzte)}.json`, inhalt);
+    await setMeta('gesendetBis', letzte);
+  }
+  if (geraeteName) {
+    await t.schreibe(`${WURZEL}/${ich}/geraet.info`, JSON.stringify({ id: ich, name: geraeteName, stand: new Date().toISOString() }));
+  }
+
+  // 2) Änderungen der anderen Geräte einlesen
+  const gelesen = await getMeta<Record<string, number>>('gelesenBis', {});
+  let empfangen = 0;
+  let geaendert = 0;
+  for (const g of await t.liste(WURZEL)) {
+    if (!g.ordner || g.name === ich) continue;
+    const dateien = (await t.liste(`${WURZEL}/${g.name}`))
+      .filter((d) => !d.ordner && /^\d{10}-\d{10}\.json$/.test(d.name))
+      .map((d) => ({ name: d.name, letzte: Number(d.name.slice(11, 21)) }))
+      .filter((d) => d.letzte > (gelesen[g.name] ?? 0))
+      .sort((a, b) => a.letzte - b.letzte);
+    for (const d of dateien) {
+      const daten = JSON.parse(await t.lies(`${WURZEL}/${g.name}/${d.name}`)) as { ops: Op[] };
+      empfangen += daten.ops.length;
+      geaendert += await spieleEin(daten.ops);
+      gelesen[g.name] = d.letzte;
+      await setMeta('gelesenBis', gelesen);
+    }
+  }
+
+  const ergebnis = { gesendet: neue.length, empfangen, geaendert, zeit: new Date().toISOString() };
+  await setMeta('letzterSync', ergebnis);
+  return ergebnis;
+}

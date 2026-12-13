@@ -1,0 +1,1914 @@
+{
+ "format": "pm-vorlagen",
+ "version": 1,
+ "stand": "2026-12-13",
+ "fristbezug": {
+  "S": "Projektstart",
+  "Z": "Zuwendungsbescheid bzw. Zusage",
+  "F": "Fertigstellung"
+ },
+ "vorlagen": [
+  {
+   "id": "anfrage",
+   "name": "Anfrage und Angebot",
+   "gruppe": "Akquise",
+   "foerderweg": "–",
+   "beschreibung": "Vom Erstkontakt bis zur Auftragserteilung. Nach Auftrag das Folgeprojekt mit der passenden Vorlage anlegen.",
+   "ersetzt": [
+    "Anfrage / Angebot",
+    "Anfrage/Angebot"
+   ],
+   "pakete": [
+    {
+     "frist": {
+      "wert": 5,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Anfrage bearbeiten",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Anfrage mit Gebäude, Anliegen und Förderwunsch erfassen",
+       "neu": true
+      },
+      {
+       "text": "Kontakt mit Kund:in aufnehmen"
+      },
+      {
+       "text": "Unterlagen anfordern (Pläne, Fotos, Verbräuche)",
+       "optional": true
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 14,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Angebot",
+     "art": "FRIST",
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Angebot erstellen und versenden"
+      },
+      {
+       "text": "Angebot nachfassen",
+       "neu": true
+      },
+      {
+       "text": "Auftrag erhalten, Folgeprojekt mit passender Vorlage anlegen",
+       "neu": true
+      }
+     ]
+    }
+   ],
+   "pruefen": []
+  },
+  {
+   "id": "isfp",
+   "name": "iSFP Wohngebäude",
+   "gruppe": "Beratung",
+   "foerderweg": "BAFA EBW",
+   "beschreibung": "Individueller Sanierungsfahrplan mit Förderung der Energieberatung für Wohngebäude (EBW).",
+   "ersetzt": [
+    "iSFP",
+    "iSFP Wohngebäude"
+   ],
+   "pakete": [
+    {
+     "frist": {
+      "wert": 10,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Förderantrag Energieberatung stellen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Daten bei Kund:in abfragen"
+      },
+      {
+       "text": "Beratungsvertrag mit Bedingung der Förderzusage schließen",
+       "hinweis": "Vertragsschluss vor Antrag nur mit Bedingung der Förderzusage.",
+       "neu": true
+      },
+      {
+       "text": "Vollmacht einholen",
+       "neu": true
+      },
+      {
+       "text": "Antrag im BAFA-Portal stellen (per Vollmacht) oder Kund:in auf Antragstellung hinweisen",
+       "hinweis": "EBW-Richtlinie endet am 31.12.2026; maßgeblich ist das Antragsdatum. Nachfolge noch nicht veröffentlicht."
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 20,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Daten aufnehmen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Pläne und weitere Informationen anfordern",
+       "kunde": true
+      },
+      {
+       "text": "Vor-Ort-Termin vereinbaren"
+      },
+      {
+       "text": "Datenaufnahme vorbereiten"
+      },
+      {
+       "text": "Vor-Ort-Termin durchführen (Fotos, Bauteile, Anlagentechnik)"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 2,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Sanierungsfahrplan erstellen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "IST-Zustand in der Energieberater-Software anlegen"
+      },
+      {
+       "text": "Sanierungskonzept und Maßnahmenpakete festlegen"
+      },
+      {
+       "text": "SOLL-Zustände je Maßnahmenpaket berechnen"
+      },
+      {
+       "text": "Sanierungsfahrplan und Umsetzungshilfe erstellen",
+       "neu": true
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 2,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Energieberatung abschließen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Abschlussgespräch vereinbaren"
+      },
+      {
+       "text": "Abschlussgespräch durchführen und iSFP übergeben"
+      },
+      {
+       "text": "Rechnung für iSFP stellen"
+      },
+      {
+       "text": "Erklärung nach Durchführung (EnD) an Kund:in senden"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 2,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Verwendungsnachweis einreichen",
+     "art": "FRIST",
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Verwendungsnachweis abrufen"
+      },
+      {
+       "text": "Verwendungsnachweis an Kund:in senden"
+      },
+      {
+       "text": "Verwendungsnachweis im BAFA-Portal abschließen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 9,
+      "einheit": "Monate",
+      "bezug": "Z"
+     },
+     "paket": "Ende Bewilligungszeitraum: Beratung abgeschlossen",
+     "art": "FRIST",
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Prüfen, ob Beratung und Verwendungsnachweis vollständig sind",
+       "neu": true
+      }
+     ]
+    }
+   ],
+   "pruefen": [
+    "Bewilligungszeitraum 9 Monate und VN-Frist 6 Monate danach aus Sekundärquelle (energieberatung-nds.de, Stand 23.11.2026); gegen Zuwendungsbescheid prüfen.",
+    "Nachfolgeförderung für Anträge ab 01.01.2027 offen."
+   ]
+  },
+  {
+   "id": "ebn",
+   "name": "Energieberatung Nichtwohngebäude",
+   "gruppe": "Beratung",
+   "foerderweg": "BAFA EBN",
+   "beschreibung": "Energieberatung für Nichtwohngebäude mit Energieberatungsbericht (Sanierungsfahrplan oder Neubau).",
+   "ersetzt": [
+    "EB Nichtwohngebäude",
+    "Energieberatung Nichtwohngebäude"
+   ],
+   "pakete": [
+    {
+     "frist": {
+      "wert": 11,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Förderantrag Energieberatung stellen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Daten bei Kund:in abfragen (Unternehmensgröße, De-minimis)",
+       "hinweis": "De-minimis-Prüfung ist eigene Ergänzung."
+      },
+      {
+       "text": "Beratungsvertrag mit Bedingung der Förderzusage schließen",
+       "neu": true
+      },
+      {
+       "text": "Antrag im BAFA-Portal stellen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 20,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Daten aufnehmen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Pläne, Nutzungsprofile und Verbräuche anfordern",
+       "kunde": true
+      },
+      {
+       "text": "Vor-Ort-Termin vereinbaren"
+      },
+      {
+       "text": "Datenaufnahme vorbereiten (Zonierung)"
+      },
+      {
+       "text": "Vor-Ort-Termin durchführen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 2,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Energieberatungsbericht erstellen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "IST-Zustand in der Software anlegen (DIN V 18599)"
+      },
+      {
+       "text": "Sanierungskonzept festlegen"
+      },
+      {
+       "text": "SOLL-Zustände berechnen"
+      },
+      {
+       "text": "Energieberatungsbericht schreiben"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 2,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Energieberatung abschließen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Bericht an Kund:in senden"
+      },
+      {
+       "text": "Abschlussgespräch vereinbaren und durchführen"
+      },
+      {
+       "text": "Rechnung stellen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 3,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Verwendungsnachweis einreichen",
+     "art": "FRIST",
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Verwendungsnachweis abrufen"
+      },
+      {
+       "text": "Verwendungsnachweis an Kund:in senden"
+      },
+      {
+       "text": "Verwendungsnachweis im BAFA-Portal hinterlegen"
+      }
+     ]
+    }
+   ],
+   "pruefen": [
+    "Aktuelle EBN-Bedingungen (Laufzeit, Bewilligungszeitraum) nicht geprüft; vor Nutzung mit BAFA-Merkblatt abgleichen."
+   ]
+  },
+  {
+   "id": "heizentscheidung",
+   "name": "Heizungsentscheidung (GModG)",
+   "gruppe": "Beratung",
+   "foerderweg": "–",
+   "beschreibung": "Beratung vor dem Heizungstausch: Optionen vergleichen, mit Kund:in entscheiden, Umsetzung vorbereiten. Die Pakete 4 und 5 sind Alternativen: nach dem Entscheidungsgespräch eins davon behalten.",
+   "ersetzt": [
+    "Heizungsentscheidung (GModG)"
+   ],
+   "pakete": [
+    {
+     "frist": {
+      "wert": 6,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Heizung und Verbrauch aufnehmen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Fotos von Typenschild, Heizraum und letztem Schornsteinfeger-Protokoll anfordern",
+       "kunde": true,
+       "hinweis": "Das Typenschild ist ein Aufkleber oder Metallschild an der Heizung mit Hersteller, Modell und Baujahr."
+      },
+      {
+       "text": "Verbrauchsabrechnungen der letzten drei Jahre anfordern",
+       "kunde": true
+      },
+      {
+       "text": "Zustand der Anlage einordnen (Alter, Defekte, Ersatzteillage)"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 20,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Heizungsoptionen vergleichen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Eignung für Wärmepumpe prüfen (Vorlauftemperatur, Heizkörper, optional Heizlast)"
+      },
+      {
+       "text": "Kommunale Wärmeplanung und Fernwärme-Verfügbarkeit abfragen"
+      },
+      {
+       "text": "Kostenvergleich über 20 Jahre: Wärmepumpe, Hybrid, Gas/Öl mit Bio-Treppe (inkl. CO2-Preis)"
+      },
+      {
+       "text": "Bei Gas/Öl: Erfüllungswege der Bio-Treppe vergleichen"
+      },
+      {
+       "text": "Förderfähigkeit je Option prüfen (KfW 458)"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 29,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Mit Kund:in entscheiden",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Ergebnisbericht an Kund:in senden"
+      },
+      {
+       "text": "Entscheidungsgespräch führen"
+      },
+      {
+       "text": "Entscheidung dokumentieren und bestätigen lassen"
+      },
+      {
+       "text": "Rechnung für Heizungsberatung stellen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 1,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Wärmepumpe oder Hybrid vorbereiten",
+     "art": null,
+     "optional": true,
+     "aufgaben": [
+      {
+       "text": "Angebote von Fachbetrieben anfordern",
+       "kunde": true
+      },
+      {
+       "text": "Folgeprojekt „Heizungstausch (KfW 458)“ anlegen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 1,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Bio-Treppe für Gas oder Öl absichern",
+     "art": null,
+     "optional": true,
+     "aufgaben": [
+      {
+       "text": "Erfüllungsweg festlegen (Bio-Anteil im Liefervertrag ab 2029 oder Ersatzmaßnahme)"
+      },
+      {
+       "text": "Übersicht zur Bio-Treppe an Kund:in senden"
+      },
+      {
+       "text": "Kund:in auf jährliche Lieferantenbestätigung hinweisen"
+      },
+      {
+       "text": "Ersatzmaßnahme als Folgeprojekt anlegen",
+       "optional": true
+      }
+     ]
+    }
+   ],
+   "pruefen": [
+    "Bio-Treppe nach GModG § 43: 10 % ab 2029, 15 % ab 2030, 30 % ab 2035, 60 % ab 2040 (GModG-Infoportal)."
+   ]
+  },
+  {
+   "id": "heizlast",
+   "name": "Heizlast und hydraulischer Abgleich",
+   "gruppe": "Beratung",
+   "foerderweg": "–",
+   "beschreibung": "Raumweise Heizlast nach DIN EN 12831-1, optional hydraulischer Abgleich nach Verfahren B.",
+   "ersetzt": [
+    "Heizlast und hydraulischer Abgleich"
+   ],
+   "pakete": [
+    {
+     "frist": {
+      "wert": 1,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Anfrage und Angebot bearbeiten",
+     "art": null,
+     "optional": true,
+     "aufgaben": [
+      {
+       "text": "Kontakt mit Kund:in aufnehmen"
+      },
+      {
+       "text": "Angebot erstellen und versenden"
+      },
+      {
+       "text": "Auftrag erhalten"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 9,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Unterlagen und Daten aufnehmen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Grundrisse, Fotos je Heizkörper und Typenschild anfordern",
+       "kunde": true
+      },
+      {
+       "text": "Datenaufnahme vorbereiten"
+      },
+      {
+       "text": "Vor-Ort-Termin vereinbaren"
+      },
+      {
+       "text": "Vor-Ort-Termin durchführen (Räume, Bauteile, Heizflächen, Ventile, Pumpe)"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 13,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Heizlast berechnen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Gebäudemodell in der Software anlegen"
+      },
+      {
+       "text": "Raumweise Heizlast nach DIN EN 12831-1 berechnen"
+      },
+      {
+       "text": "Heizflächen prüfen und erforderliche Vorlauftemperatur ermitteln"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 17,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Hydraulischen Abgleich berechnen",
+     "art": null,
+     "optional": true,
+     "aufgaben": [
+      {
+       "text": "Hydraulischen Abgleich nach Verfahren B berechnen"
+      },
+      {
+       "text": "Einstellwerte für das Fachunternehmen aufbereiten"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 20,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Ergebnisse übergeben und abschließen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Ergebnisbericht an Kund:in senden"
+      },
+      {
+       "text": "Ergebnisse an das Fachunternehmen übergeben"
+      },
+      {
+       "text": "Bestätigung des Fachunternehmens (VdZ-Formular) ablegen",
+       "optional": true
+      },
+      {
+       "text": "Rechnung stellen"
+      }
+     ]
+    }
+   ],
+   "pruefen": []
+  },
+  {
+   "id": "beg-em",
+   "name": "BEG EM Gebäudehülle und Anlagentechnik",
+   "gruppe": "BEG Einzelmaßnahmen",
+   "foerderweg": "BAFA BEG EM",
+   "beschreibung": "Ein Ablauf für alle BAFA-Einzelmaßnahmen an Hülle und Anlagentechnik (ohne Heizung). Die Maßnahme wählst du beim Anlegen; die passenden Prüfaufgaben sind optional.",
+   "ersetzt": [
+    "Sanierung Einzelmaßnahmen",
+    "Einzelmaßnahmen",
+    "Fassadendämmung",
+    "Dachsanierung",
+    "Kellerdeckendämmung",
+    "Fenstertausch",
+    "Türentausch",
+    "Anlagentechnik (ohne Wärme)"
+   ],
+   "pakete": [
+    {
+     "frist": {
+      "wert": 9,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Förderantrag vorbereiten",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Daten zur Maßnahme bei Kund:in abfragen"
+      },
+      {
+       "text": "Angebot: technische Mindestanforderungen und Förderbedingungen erfüllt?"
+      },
+      {
+       "text": "Liefer- oder Leistungsvertrag mit auflösender oder aufschiebender Bedingung der Förderzusage?"
+      },
+      {
+       "text": "Umsetzung im Bewilligungszeitraum möglich (36 Monate)?"
+      },
+      {
+       "text": "Fenster: schadensfreie Einbaumöglichkeit prüfen (Merkblatt Verband Fenster + Fassade)",
+       "optional": true
+      },
+      {
+       "text": "Fenster: lüftungstechnische Maßnahmen prüfen (Lüftungskonzept)",
+       "optional": true
+      },
+      {
+       "text": "Keller/Dach: schadensfreie Einbaumöglichkeit prüfen (Feuchteschutz, Luftdichtheit)",
+       "optional": true
+      },
+      {
+       "text": "iSFP vorhanden? iSFP-Bonus prüfen",
+       "optional": true,
+       "hinweis": "Seit 21.07.2026 nur für förderfähige Kosten über 30.000 €.",
+       "neu": true
+      },
+      {
+       "text": "Unterlagen vollständig (inkl. Vollmacht)?"
+      },
+      {
+       "text": "Förderfähigkeit insgesamt gegeben?"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 19,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Förderantrag stellen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Technische Projektbeschreibung (TPB) erstellen",
+       "hinweis": "Seit 21.07.2026 neue TPB-ID erforderlich."
+      },
+      {
+       "text": "Antrag im BAFA-Portal stellen (durch Kund:in oder per Vollmacht)"
+      },
+      {
+       "text": "Eingangsbestätigung ablegen und an Kund:in senden"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 3,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Zuwendungsbescheid verarbeiten",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Rückmeldung BAFA bearbeiten",
+       "optional": true
+      },
+      {
+       "text": "Zuwendungsbescheid an Kund:in senden"
+      },
+      {
+       "text": "Datum des Zuwendungsbescheids im Projekt eintragen (setzt die Frist zum Bewilligungsende)",
+       "neu": true
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 5,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Baubegleitung und Vor-Ort-Kontrolle",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Vor-Ort-Termin vereinbaren"
+      },
+      {
+       "text": "Vor-Ort-Termin durchführen"
+      },
+      {
+       "text": "Fotodokumentation ablegen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 10,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Antragsabschluss vorbereiten",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Rechnung und Fachunternehmererklärung anfordern",
+       "kunde": true
+      },
+      {
+       "text": "Zahlungsnachweise anfordern",
+       "kunde": true
+      },
+      {
+       "text": "Erklärung wahrheitsgemäße Angaben ablegen"
+      },
+      {
+       "text": "Rechnung für Energieberatung stellen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 10,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Verwendungsnachweis erstellen",
+     "art": "FRIST",
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Technischen Projektnachweis (TPN) erstellen"
+      },
+      {
+       "text": "Verwendungsnachweis im BAFA-Portal einreichen (durch Kund:in oder per Vollmacht)"
+      },
+      {
+       "text": "Projektdokumentation ablegen (Aufbewahrungsfrist)"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 36,
+      "einheit": "Monate",
+      "bezug": "Z"
+     },
+     "paket": "Ende Bewilligungszeitraum",
+     "art": "FRIST",
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Verwendungsnachweis eingereicht? Sonst Verlängerung prüfen",
+       "neu": true
+      }
+     ]
+    }
+   ],
+   "pruefen": [
+    "Bewilligungszeitraum 36 Monate stammt aus der alten Vorlage; gegen BEG-EM-Richtlinie vom 17.08.2026 (rückwirkend ab 21.07.2026) und Zuwendungsbescheid prüfen."
+   ]
+  },
+  {
+   "id": "beg-em-ho",
+   "name": "BEG EM Heizungsoptimierung",
+   "gruppe": "BEG Einzelmaßnahmen",
+   "foerderweg": "BAFA BEG EM",
+   "beschreibung": "Heizungsoptimierung inkl. hydraulischem Abgleich über BAFA.",
+   "ersetzt": [
+    "Heizungsoptimierung"
+   ],
+   "pakete": [
+    {
+     "frist": {
+      "wert": 9,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Förderantrag vorbereiten",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Daten zur Maßnahme bei Kund:in abfragen"
+      },
+      {
+       "text": "Angebot: technische Mindestanforderungen und Förderbedingungen erfüllt?"
+      },
+      {
+       "text": "Liefer- oder Leistungsvertrag mit auflösender oder aufschiebender Bedingung der Förderzusage?"
+      },
+      {
+       "text": "Umsetzung im Bewilligungszeitraum möglich (36 Monate)?"
+      },
+      {
+       "text": "Unterlagen vollständig (inkl. Vollmacht)?"
+      },
+      {
+       "text": "Heizlastberechnung durchführen",
+       "optional": true
+      },
+      {
+       "text": "Förderfähigkeit insgesamt gegeben?"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 19,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Förderantrag stellen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Technische Projektbeschreibung (TPB) erstellen",
+       "hinweis": "Seit 21.07.2026 neue TPB-ID erforderlich."
+      },
+      {
+       "text": "Antrag im BAFA-Portal stellen (durch Kund:in oder per Vollmacht)"
+      },
+      {
+       "text": "Eingangsbestätigung ablegen und an Kund:in senden"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 3,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Zuwendungsbescheid verarbeiten",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Rückmeldung BAFA bearbeiten",
+       "optional": true
+      },
+      {
+       "text": "Zuwendungsbescheid an Kund:in senden"
+      },
+      {
+       "text": "Datum des Zuwendungsbescheids im Projekt eintragen (setzt die Frist zum Bewilligungsende)",
+       "neu": true
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 5,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Baubegleitung und Vor-Ort-Kontrolle",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Vor-Ort-Termin vereinbaren"
+      },
+      {
+       "text": "Vor-Ort-Termin durchführen"
+      },
+      {
+       "text": "Fotodokumentation ablegen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 22,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Antragsabschluss vorbereiten",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Rechnung und Fachunternehmererklärung anfordern",
+       "kunde": true
+      },
+      {
+       "text": "Hydraulischer Abgleich Verfahren B durchgeführt? (VdZ-Formular)"
+      },
+      {
+       "text": "Zahlungsnachweise anfordern",
+       "kunde": true
+      },
+      {
+       "text": "Erklärung wahrheitsgemäße Angaben ablegen"
+      },
+      {
+       "text": "Rechnung für Energieberatung stellen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 22,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Verwendungsnachweis erstellen",
+     "art": "FRIST",
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Technischen Projektnachweis (TPN) erstellen"
+      },
+      {
+       "text": "Verwendungsnachweis im BAFA-Portal einreichen (durch Kund:in oder per Vollmacht)"
+      },
+      {
+       "text": "Projektdokumentation ablegen (Aufbewahrungsfrist)"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 36,
+      "einheit": "Monate",
+      "bezug": "Z"
+     },
+     "paket": "Ende Bewilligungszeitraum",
+     "art": "FRIST",
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Verwendungsnachweis eingereicht? Sonst Verlängerung prüfen",
+       "neu": true
+      }
+     ]
+    }
+   ],
+   "pruefen": [
+    "Bewilligungszeitraum 36 Monate stammt aus der alten Vorlage; gegen BEG-EM-Richtlinie vom 17.08.2026 (rückwirkend ab 21.07.2026) und Zuwendungsbescheid prüfen.",
+    "Interne Ziel-Frist 22 Monate aus alter Vorlage übernommen; Grund bitte bestätigen."
+   ]
+  },
+  {
+   "id": "heizung-kfw",
+   "name": "Heizungstausch (KfW 458)",
+   "gruppe": "BEG Einzelmaßnahmen",
+   "foerderweg": "KfW 458",
+   "beschreibung": "Heizungstausch in Wohngebäuden mit KfW-Zuschuss 458; Antrag stellt die Kund:in im Portal „Meine KfW“.",
+   "ersetzt": [
+    "Heizungstausch",
+    "Sanierung Einzelmaßnahmen Heizungstausch"
+   ],
+   "pakete": [
+    {
+     "frist": {
+      "wert": 9,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Förderantrag vorbereiten",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Daten zur Maßnahme bei Kund:in abfragen"
+      },
+      {
+       "text": "Angebot: technische Mindestanforderungen und Förderbedingungen erfüllt?"
+      },
+      {
+       "text": "Liefer- oder Leistungsvertrag mit auflösender oder aufschiebender Bedingung der Förderzusage?"
+      },
+      {
+       "text": "Umsetzung im Bewilligungszeitraum möglich (36 Monate)?"
+      },
+      {
+       "text": "Boni prüfen: Klimageschwindigkeit, Einkommen, ab 2027 EU-Herkunft Wärmepumpe",
+       "neu": true
+      },
+      {
+       "text": "Unterlagen vollständig (inkl. Vollmacht)?"
+      },
+      {
+       "text": "Förderfähigkeit insgesamt gegeben?"
+      },
+      {
+       "text": "Heizlastberechnung durchführen",
+       "optional": true
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 19,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Förderantrag stellen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Bestätigung zum Antrag (BzA) erstellen"
+      },
+      {
+       "text": "Kund:in stellt Antrag in „Meine KfW“",
+       "kunde": true
+      },
+      {
+       "text": "Eingangsbestätigung bei Kund:in abfragen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 3,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Zusage verarbeiten",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Erhalt der Zusage abfragen (Hinweis: Kopie an Fachunternehmen)"
+      },
+      {
+       "text": "Zusage prüfen (Förderbetrag gegen BzA)"
+      },
+      {
+       "text": "Datum der Zusage im Projekt eintragen (setzt die Frist zum Bewilligungsende)",
+       "neu": true
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 5,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Baubegleitung und Vor-Ort-Kontrolle",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Vor-Ort-Termin vereinbaren"
+      },
+      {
+       "text": "Vor-Ort-Termin durchführen"
+      },
+      {
+       "text": "Fotodokumentation ablegen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 10,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Antragsabschluss vorbereiten",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Rechnung und Fachunternehmererklärung anfordern",
+       "kunde": true
+      },
+      {
+       "text": "Hydraulischer Abgleich Verfahren B durchgeführt? (VdZ-Formular)"
+      },
+      {
+       "text": "Zahlungsnachweise anfordern",
+       "kunde": true
+      },
+      {
+       "text": "Erklärung wahrheitsgemäße Angaben ablegen"
+      },
+      {
+       "text": "Rechnung für Energieberatung stellen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 10,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Nachweis (BnD) erstellen",
+     "art": "FRIST",
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Bestätigung nach Durchführung (BnD) erstellen"
+      },
+      {
+       "text": "Kund:in reicht Nachweis in „Meine KfW“ ein",
+       "kunde": true
+      },
+      {
+       "text": "Projektdokumentation ablegen (Aufbewahrungsfrist)"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 36,
+      "einheit": "Monate",
+      "bezug": "Z"
+     },
+     "paket": "Ende Bewilligungszeitraum",
+     "art": "FRIST",
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Nachweis eingereicht? Sonst Verlängerung prüfen",
+       "neu": true
+      }
+     ]
+    }
+   ],
+   "pruefen": [
+    "Zuschuss 458: Grundförderung 30 %, Klimageschwindigkeitsbonus seit 21.07.2026 16 % und ab 01.02.2027 halbjährlich um 4 Punkte sinkend (Sekundärquelle); vor Beratung gegen KfW-Merkblatt prüfen.",
+    "Bewilligungszeitraum 36 Monate aus alter Vorlage; gegen KfW-Merkblatt prüfen."
+   ]
+  },
+  {
+   "id": "rechnungspruefung",
+   "name": "Rechnungsprüfung",
+   "gruppe": "BEG Einzelmaßnahmen",
+   "foerderweg": "–",
+   "beschreibung": "Prüfung von Handwerkerrechnungen für Kund:innen.",
+   "ersetzt": [
+    "Rechnungsprüfung"
+   ],
+   "pakete": [
+    {
+     "frist": {
+      "wert": 6,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Rechnungsprüfung durchführen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Rechnungen von Kund:in anfordern",
+       "kunde": true
+      },
+      {
+       "text": "Rechnungen prüfen"
+      },
+      {
+       "text": "Feedback an Kund:in geben"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 6,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Antragsfrist",
+     "art": "ANTRAGSFRIST",
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Bearbeitung abgeschlossen"
+      }
+     ]
+    }
+   ],
+   "pruefen": [
+    "Unklar, worauf sich die 6-Monats-Antragsfrist bezieht; bitte erläutern."
+   ]
+  },
+  {
+   "id": "eh-sanierung",
+   "name": "Sanierung Effizienzhaus (KfW)",
+   "gruppe": "Effizienzhaus",
+   "foerderweg": "KfW 261",
+   "beschreibung": "Sanierung zum Effizienzhaus mit KfW-Kredit 261, Fachplanung und Baubegleitung.",
+   "ersetzt": [
+    "Effizienzhaus",
+    "Sanierung Effizienzhaus"
+   ],
+   "pakete": [
+    {
+     "frist": {
+      "wert": 27,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Sanierung planen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Planungsunterlagen anfordern",
+       "kunde": true
+      },
+      {
+       "text": "Gebäude energetisch bilanzieren (IST und Ziel-EH-Stufe)"
+      },
+      {
+       "text": "Sanierungskonzept ausarbeiten und übergeben"
+      },
+      {
+       "text": "Boni prüfen (iSFP, WPB, Serielle Sanierung)",
+       "neu": true
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 2,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Bestätigung zum Antrag (BzA)",
+     "art": "FRIST",
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Daten bei Kund:in abfragen"
+      },
+      {
+       "text": "Förderfähigkeit insgesamt gegeben?"
+      },
+      {
+       "text": "BzA-ID erstellen"
+      },
+      {
+       "text": "BzA-ID an Kund:in für Antrag bei der Hausbank übergeben"
+      },
+      {
+       "text": "Datum der Zusage im Projekt eintragen",
+       "neu": true
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 6,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Anlagentechnik planen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Angebote der Fachunternehmen prüfen"
+      },
+      {
+       "text": "Notwendigkeit lüftungstechnischer Maßnahmen prüfen"
+      },
+      {
+       "text": "Lüftungskonzept erstellen und übergeben"
+      },
+      {
+       "text": "Wärmebrückennachweis berechnen",
+       "optional": true
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 7,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Effizienzhaus dokumentieren",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Luftdichtheitskonzept erstellen"
+      },
+      {
+       "text": "Nachweis sommerlicher Wärmeschutz erstellen"
+      },
+      {
+       "text": "Bauteilaufbauten den Plänen zuordnen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 9,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Angebote und Ausführung prüfen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Angebote auf technische Ausführung prüfen"
+      },
+      {
+       "text": "Ausführung mit Schichtaufbauten dokumentieren"
+      },
+      {
+       "text": "Angebote auf förderfähige Kosten prüfen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 12,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Baubegleitung und Vor-Ort-Kontrolle",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Vor-Ort-Termin vereinbaren"
+      },
+      {
+       "text": "Vor-Ort-Termin durchführen"
+      },
+      {
+       "text": "Fotodokumentation ablegen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 15,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Abschluss vorbereiten (BnD)",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Rechnungen der Fachunternehmen anfordern",
+       "kunde": true
+      },
+      {
+       "text": "Zahlungsnachweise anfordern",
+       "kunde": true
+      },
+      {
+       "text": "Datenblätter und Fachunternehmererklärungen dokumentieren"
+      },
+      {
+       "text": "Rechnung für Energieberatung stellen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 17,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Fördervorgang abschließen",
+     "art": "FRIST",
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "BnD-ID erstellen"
+      },
+      {
+       "text": "BnD-ID und KfW-Dokumentation an Kund:in senden"
+      },
+      {
+       "text": "Projektdokumentation ablegen (Aufbewahrungsfrist)"
+      }
+     ]
+    }
+   ],
+   "pruefen": [
+    "Programmnummer KfW 261 und Boni (WPB, Serielle Sanierung) aus eigenem Wissen und Sekundärquelle; gegen KfW-Merkblatt prüfen.",
+    "FRIST-Markierung am Vor-Ort-Paket entfernt, da keine Förderfrist."
+   ]
+  },
+  {
+   "id": "neubau",
+   "name": "Neubau mit Wärmeschutznachweis und KfW-Förderung",
+   "gruppe": "Effizienzhaus",
+   "foerderweg": "KfW KFN/KNN/WEF",
+   "beschreibung": "Vom Wärmeschutznachweis zum Bauantrag bis zur BnD. Ohne Förderung nur die ersten beiden Pakete verwenden.",
+   "ersetzt": [
+    "Neubau (Wärmeschutznachweis, KfW)",
+    "Klimafreundlicher Neubau – Wohngebäude",
+    "Neubau Effizienzhaus"
+   ],
+   "pakete": [
+    {
+     "frist": {
+      "wert": 13,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Projekt aufnehmen und Förderweg klären",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Entwurfspläne und Baubeschreibung anfordern",
+       "kunde": true
+      },
+      {
+       "text": "Leistungsumfang festlegen: nur Wärmeschutznachweis oder mit Förderung (KFN, KNN, Wohneigentum für Familien), mit oder ohne QNG"
+      },
+      {
+       "text": "Bei Förderung: eigene Listung mit LCA-Zusatzqualifikation in der Energieeffizienz-Expertenliste prüfen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 29,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Wärmeschutznachweis zum Bauantrag",
+     "art": null,
+     "optional": true,
+     "aufgaben": [
+      {
+       "text": "Anforderungen nach GModG berechnen"
+      },
+      {
+       "text": "Nachweis sommerlicher Wärmeschutz erstellen (DIN 4108-2)"
+      },
+      {
+       "text": "Wärmeschutznachweis an Entwurfsverfasser:in übergeben"
+      },
+      {
+       "text": "Rechnung für Wärmeschutznachweis stellen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 1,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Energetisch planen und LCA erstellen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Effizienzhaus-Stufe berechnen"
+      },
+      {
+       "text": "Energetisches Gesamtkonzept festlegen (Hülle und Anlagentechnik)"
+      },
+      {
+       "text": "Lebenszyklusanalyse (LCA) inkl. Raumflächenermittlung erstellen"
+      },
+      {
+       "text": "Wärmebrücken- und Luftdichtheitskonzept erstellen"
+      },
+      {
+       "text": "Lüftungskonzept erstellen"
+      },
+      {
+       "text": "Energieberatungsbericht an Kund:in senden",
+       "optional": true
+      },
+      {
+       "text": "Bei QNG: Kund:in beauftragt Zertifizierungsstelle",
+       "optional": true,
+       "kunde": true
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 2,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Förderantrag vor Vorhabenbeginn",
+     "art": "FRIST",
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Förderfähigkeit insgesamt prüfen",
+       "hinweis": "Antrag muss vor Vorhabenbeginn bei der Hausbank liegen."
+      },
+      {
+       "text": "Bestätigung zum Antrag (BzA) erstellen"
+      },
+      {
+       "text": "Kund:in beantragt Kredit bei der Hausbank",
+       "kunde": true
+      },
+      {
+       "text": "Kreditzusage ablegen und Datum im Projekt eintragen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 8,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Bau begleiten",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Angebote der Gewerke auf technische Anforderungen prüfen"
+      },
+      {
+       "text": "Baustellenbegehung(en) mit Fotodokumentation"
+      },
+      {
+       "text": "Verbaute Materialien für die LCA dokumentieren"
+      },
+      {
+       "text": "Bei Aufstellung der förderfähigen Kosten mitwirken"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 14,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Fertigstellung prüfen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Protokoll der Luftdichtheitsmessung prüfen"
+      },
+      {
+       "text": "Bestätigung des hydraulischen Abgleichs anfordern"
+      },
+      {
+       "text": "Anlagentechnik prüfen und Übergabe begleiten"
+      },
+      {
+       "text": "Effizienzhaus-Berechnung und LCA auf den gebauten Stand aktualisieren"
+      },
+      {
+       "text": "Bei QNG: Zertifikat prüfen",
+       "optional": true
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 18,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Nachweis erstellen und abschließen",
+     "art": "FRIST",
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Rechnungen und Zahlungsnachweise anfordern",
+       "kunde": true
+      },
+      {
+       "text": "Bestätigung nach Durchführung (BnD) erstellen"
+      },
+      {
+       "text": "BnD und KfW-Dokumentation an Kund:in senden"
+      },
+      {
+       "text": "Rechnung für Fachplanung und Baubegleitung stellen"
+      },
+      {
+       "text": "Projektdokumentation ablegen (Aufbewahrungsfrist)"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 24,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Energieausweis nach Fertigstellung",
+     "art": null,
+     "optional": true,
+     "aufgaben": [
+      {
+       "text": "Bilanz auf gebauten Stand aktualisieren"
+      },
+      {
+       "text": "Energiebedarfsausweis ausstellen und registrieren"
+      },
+      {
+       "text": "Ausweis an Kund:in senden"
+      }
+     ]
+    }
+   ],
+   "pruefen": [
+    "Programmnummern (KFN 297/298, KNN 296, WEF 300) aus alter Vorlage und eigenem Wissen; gegen KfW prüfen."
+   ]
+  },
+  {
+   "id": "wsn",
+   "name": "Wärmeschutznachweis Neubau (GModG)",
+   "gruppe": "GModG-Nachweis",
+   "foerderweg": "–",
+   "beschreibung": "Nachweis nach GModG (bis 07/2026 GEG) für Wohn- und Nichtwohngebäude ohne Förderung.",
+   "ersetzt": [
+    "Wärmeschutznachweis Wohngebäude",
+    "Wärmeschutznachweis Nichtwohngebäude"
+   ],
+   "pakete": [
+    {
+     "frist": {
+      "wert": 14,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Planung",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Pläne (Grundrisse, Schnitte, Ansichten) anfordern",
+       "kunde": true
+      },
+      {
+       "text": "Bauteilaufbauten abstimmen"
+      },
+      {
+       "text": "Anlagentechnik abstimmen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 30,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Wärmeschutznachweis erstellen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Gebäude in der Software erfassen"
+      },
+      {
+       "text": "NWG: Zonierung nach DIN V 18599",
+       "optional": true
+      },
+      {
+       "text": "Anlagentechnik erfassen"
+      },
+      {
+       "text": "Nachweis sommerlicher Wärmeschutz erstellen (DIN 4108-2)"
+      },
+      {
+       "text": "Wärmebrückenkonzept erstellen"
+      },
+      {
+       "text": "Nachweis und Dokumentation übergeben"
+      },
+      {
+       "text": "Vorläufigen Energieausweis übergeben",
+       "optional": true
+      },
+      {
+       "text": "Abschlagsrechnung stellen",
+       "optional": true
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 24,
+      "einheit": "Monate",
+      "bezug": "S"
+     },
+     "paket": "Energieausweis nach Fertigstellung",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Ausführung der Hülle prüfen"
+      },
+      {
+       "text": "Ausführung der Anlagentechnik prüfen"
+      },
+      {
+       "text": "Bilanz auf gebauten Stand aktualisieren"
+      },
+      {
+       "text": "Energiebedarfsausweis ausstellen und registrieren"
+      },
+      {
+       "text": "Dokumentation exportieren und an Kund:in senden"
+      },
+      {
+       "text": "Rechnung stellen"
+      }
+     ]
+    }
+   ],
+   "pruefen": [
+    "Neue Anforderungen des GModG (Referenzgebäude, Primärenergiefaktoren, Solarpflicht) in der Software-Version prüfen."
+   ]
+  },
+  {
+   "id": "ea-bedarf",
+   "name": "Energiebedarfsausweis",
+   "gruppe": "Energieausweis",
+   "foerderweg": "–",
+   "beschreibung": "Bedarfsausweis für Bestandsgebäude.",
+   "ersetzt": [
+    "Bedarfsausweis"
+   ],
+   "pakete": [
+    {
+     "frist": {
+      "wert": 13,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Daten aufnehmen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Pläne und Unterlagen anfordern",
+       "kunde": true
+      },
+      {
+       "text": "Gebäudeart klären (Wohn-/Nichtwohngebäude, gemischt)"
+      },
+      {
+       "text": "Vor-Ort-Begehung oder Fotoaufnahme vorbereiten"
+      },
+      {
+       "text": "Vor-Ort-Begehung durchführen"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 20,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Ausweis erstellen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "IST-Zustand in der Software erfassen"
+      },
+      {
+       "text": "Modernisierungsempfehlungen festlegen",
+       "neu": true
+      },
+      {
+       "text": "Registriernummer beim DIBt beantragen",
+       "neu": true
+      },
+      {
+       "text": "Ausweis ausstellen und an Kund:in senden"
+      },
+      {
+       "text": "Kontrolldatei an DIBt übermitteln",
+       "neu": true
+      },
+      {
+       "text": "Rechnung stellen"
+      }
+     ]
+    }
+   ],
+   "pruefen": [
+    "Registrier- und Kontrolldatei-Pflicht aus eigenem Fachwissen; Fundstellen nach GModG prüfen."
+   ]
+  },
+  {
+   "id": "ea-verbrauch",
+   "name": "Energieverbrauchsausweis",
+   "gruppe": "Energieausweis",
+   "foerderweg": "–",
+   "beschreibung": "Verbrauchsausweis für Bestandsgebäude.",
+   "ersetzt": [
+    "Verbrauchsausweis"
+   ],
+   "pakete": [
+    {
+     "frist": {
+      "wert": 13,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Daten aufnehmen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Verbrauchsdaten der letzten 3 Jahre und Leerstand anfordern",
+       "kunde": true
+      },
+      {
+       "text": "Gebäudeart klären und prüfen, ob Verbrauchsausweis zulässig ist"
+      }
+     ]
+    },
+    {
+     "frist": {
+      "wert": 20,
+      "einheit": "Tage",
+      "bezug": "S"
+     },
+     "paket": "Ausweis erstellen",
+     "art": null,
+     "optional": false,
+     "aufgaben": [
+      {
+       "text": "Verbräuche witterungs- und leerstandsbereinigen"
+      },
+      {
+       "text": "Modernisierungsempfehlungen festlegen",
+       "neu": true
+      },
+      {
+       "text": "Registriernummer beim DIBt beantragen",
+       "neu": true
+      },
+      {
+       "text": "Ausweis ausstellen und an Kund:in senden"
+      },
+      {
+       "text": "Kontrolldatei an DIBt übermitteln",
+       "neu": true
+      },
+      {
+       "text": "Rechnung stellen"
+      }
+     ]
+    }
+   ],
+   "pruefen": [
+    "Nach GModG-Infoportal sind für Nichtwohngebäude keine Verbrauchsausweise mehr vorgesehen (EPBD-Teil, gestaffeltes Inkrafttreten); Stichtag prüfen."
+   ]
+  }
+ ]
+}
