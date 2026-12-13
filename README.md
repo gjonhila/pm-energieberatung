@@ -6,7 +6,7 @@ Eine Codebasis (TypeScript, React) als Browser-App/PWA; Verpackung mit Tauri 2 f
 
 ## Was v0.1 kann
 
-- Projekte aus 15 Vorlagen anlegen (14 aus verschiedenen Vorlagen überarbeitet, Stand 13.12.2026, plus Entwurf „Nachweis Sanierung/Erweiterung im Bestand“), optionale Pakete und Aufgaben wählbar
+- Projekte aus Vorlagen anlegen (verschiedene Vorlagen überarbeitet, Stand 13.12.2026, plus Entwurf „Nachweis Sanierung/Erweiterung im Bestand“), optionale Pakete und Aufgaben wählbar
 - Leistungsart (Akquise, Beratung, Förderung, Nachweis, Energieausweis), Vorhaben (Neubau, Sanierung, Erweiterung, Bestand), Gebäudeart (WG/NWG), Rechtsgrundlage je Projekt und Vorlage
 - Fristen rechnen sich aus Bezugsdaten; fehlt z. B. das Zusagedatum, bleibt die Frist „offen“; manuelle Fristen möglich
 - Übersicht (überfällig, 7 Tage, bei Kund:in), Aufgabenliste über alle Projekte, Fristenmonitor (FRIST-Pakete + Bewilligungsenden), Projektliste und Board
