@@ -82,9 +82,19 @@ export class GraphTransport implements Transport {
     return `https://graph.microsoft.com/v1.0/me/drive/root:/${voll}:${suffix}`;
   }
 
+  /** Jede Anfrage bricht nach 30 s ab, damit ein hängender Aufruf als Fehler sichtbar wird. */
   private async fetch(url: string, init: RequestInit = {}) {
-    const r = await fetch(url, { ...init, headers: { ...(init.headers ?? {}), Authorization: `Bearer ${await this.token()}` } });
-    return r;
+    const token = await mitZeitlimit(this.token(), 30_000, 'Microsoft-Anmeldung (Token)');
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 30_000);
+    try {
+      return await fetch(url, { ...init, signal: ctrl.signal, headers: { ...(init.headers ?? {}), Authorization: `Bearer ${token}` } });
+    } catch (e: any) {
+      if (e?.name === 'AbortError') throw new Error(`OneDrive antwortet nicht (30 s): ${decodeURIComponent(url.split('root:/')[1] ?? url)}`);
+      throw e;
+    } finally {
+      clearTimeout(timer);
+    }
   }
 
   async liste(pfad: string) {
@@ -115,4 +125,8 @@ export class GraphTransport implements Transport {
     });
     if (!r.ok) throw new Error(`OneDrive: ${r.status} beim Schreiben von ${pfad}`);
   }
+}
+
+function mitZeitlimit<T>(p: Promise<T>, ms: number, was: string): Promise<T> {
+  return Promise.race([p, new Promise<never>((_, nein) => setTimeout(() => nein(new Error(`${was}: keine Antwort nach ${ms / 1000} s`)), ms))]);
 }

@@ -41,7 +41,12 @@ export async function synchronisiere(t: Transport, geraeteName = '', schritt: (t
   }
   if (geraeteName) {
     schritt('schreibe Geräteinfo');
-    await t.schreibe(`${WURZEL}/${ich}/geraet.info`, JSON.stringify({ id: ich, name: geraeteName, stand: new Date().toISOString() }));
+    try {
+      await t.schreibe(`${WURZEL}/${ich}/geraet.json`, JSON.stringify({ id: ich, name: geraeteName, stand: new Date().toISOString() }));
+    } catch (e) {
+      // Geräteinfo ist nur eine Beschriftung; der Sync läuft auch ohne sie weiter.
+      console.warn('[Sync] Geräteinfo nicht geschrieben', e);
+    }
   }
 
   // 2) Änderungen der anderen Geräte einlesen
