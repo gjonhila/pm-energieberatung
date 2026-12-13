@@ -18,8 +18,9 @@ export interface SyncErgebnis {
   zeit: string;
 }
 
-export async function synchronisiere(t: Transport, geraeteName = ''): Promise<SyncErgebnis> {
+export async function synchronisiere(t: Transport, geraeteName = '', schritt: (text: string) => void = () => {}): Promise<SyncErgebnis> {
   const ich = await initGeraet();
+  schritt('prüfe eigene Änderungen');
 
   // 1) eigene neue Ops hochladen
   const bisher = await getMeta<number>('gesendetBis', 0);
@@ -34,10 +35,12 @@ export async function synchronisiere(t: Transport, geraeteName = ''): Promise<Sy
       ops: neue.map(({ seq, ...o }) => o),
     });
     console.info('[Sync] sende', neue.length, 'Änderungen');
+    schritt(`sende ${neue.length} Änderungen`);
     await t.schreibe(`${WURZEL}/${ich}/${pad(erste)}-${pad(letzte)}.json`, inhalt);
     await setMeta('gesendetBis', letzte);
   }
   if (geraeteName) {
+    schritt('schreibe Geräteinfo');
     await t.schreibe(`${WURZEL}/${ich}/geraet.info`, JSON.stringify({ id: ich, name: geraeteName, stand: new Date().toISOString() }));
   }
 
@@ -45,6 +48,7 @@ export async function synchronisiere(t: Transport, geraeteName = ''): Promise<Sy
   const gelesen = await getMeta<Record<string, number>>('gelesenBis', {});
   let empfangen = 0;
   let geaendert = 0;
+  schritt('lese Geräteliste');
   for (const g of await t.liste(WURZEL)) {
     if (!g.ordner || g.name === ich) continue;
     const dateien = (await t.liste(`${WURZEL}/${g.name}`))
@@ -52,6 +56,7 @@ export async function synchronisiere(t: Transport, geraeteName = ''): Promise<Sy
       .map((d) => ({ name: d.name, letzte: Number(d.name.slice(11, 21)) }))
       .filter((d) => d.letzte > (gelesen[g.name] ?? 0))
       .sort((a, b) => a.letzte - b.letzte);
+    schritt(`lese ${dateien.length} Dateien von Gerät ${g.name}`);
     for (const d of dateien) {
       const daten = JSON.parse(await t.lies(`${WURZEL}/${g.name}/${d.name}`)) as { ops: Op[] };
       empfangen += daten.ops.length;

@@ -83,7 +83,9 @@ export async function jetztSynchronisieren(interaktiv = false) {
   syncStatus.setze({ zustand: 'laeuft', kurz: 'Sync …', text: 'Synchronisiere' });
   try {
     const r = await Promise.race([
-      synchronisiere(t, await geraeteName()),
+      synchronisiere(t, await geraeteName(), (schritt) =>
+        syncStatus.setze({ zustand: 'laeuft', kurz: 'Sync …', text: `Synchronisiere: ${schritt}` }),
+      ),
       new Promise<never>((_, nein) => setTimeout(() => nein(new Error('Zeitüberschreitung nach 90 s – Verbindung zu OneDrive prüfen')), 90_000)),
     ]);
     const zeit = new Date(r.zeit).toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' });
