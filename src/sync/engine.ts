@@ -33,6 +33,7 @@ export async function synchronisiere(t: Transport, geraeteName = ''): Promise<Sy
       geraet: ich,
       ops: neue.map(({ seq, ...o }) => o),
     });
+    console.info('[Sync] sende', neue.length, 'Änderungen');
     await t.schreibe(`${WURZEL}/${ich}/${pad(erste)}-${pad(letzte)}.json`, inhalt);
     await setMeta('gesendetBis', letzte);
   }

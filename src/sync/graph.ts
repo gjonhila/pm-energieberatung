@@ -12,23 +12,28 @@ export interface GraphEinstellungen {
 }
 
 const SCOPES = ['Files.ReadWrite', 'User.Read'];
-let msal: PublicClientApplication | null = null;
+let msal: Promise<PublicClientApplication> | null = null;
 let msalFuer = '';
 
-async function client(e: GraphEinstellungen) {
+/** Eine MSAL-Instanz je Client-ID; gleichzeitige Aufrufe teilen sich die Initialisierung. */
+function client(e: GraphEinstellungen): Promise<PublicClientApplication> {
   const key = e.clientId + '|' + e.tenant;
   if (!msal || msalFuer !== key) {
-    msal = new PublicClientApplication({
-      auth: {
-        clientId: e.clientId,
-        authority: `https://login.microsoftonline.com/${e.tenant || 'common'}`,
-        redirectUri: location.origin + location.pathname,
-      },
-      cache: { cacheLocation: 'localStorage' },
-    });
-    await msal.initialize();
-    await msal.handleRedirectPromise();
     msalFuer = key;
+    msal = (async () => {
+      const c = new PublicClientApplication({
+        auth: {
+          clientId: e.clientId,
+          authority: `https://login.microsoftonline.com/${e.tenant || 'common'}`,
+          redirectUri: location.origin + location.pathname,
+        },
+        cache: { cacheLocation: 'localStorage' },
+      });
+      await c.initialize();
+      const r = await c.handleRedirectPromise();
+      if (r?.account) c.setActiveAccount(r.account);
+      return c;
+    })();
   }
   return msal;
 }
