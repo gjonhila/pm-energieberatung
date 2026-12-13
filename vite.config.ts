@@ -8,6 +8,8 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
+      injectRegister: false,
+      workbox: { cleanupOutdatedCaches: true, skipWaiting: true, clientsClaim: true },
       manifest: {
         name: 'Projekte Energieberatung',
         short_name: 'Projekte',
