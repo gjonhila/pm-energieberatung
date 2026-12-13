@@ -37,7 +37,8 @@ export async function syncArt(): Promise<SyncArt> {
 }
 
 export async function graphEinstellungen(): Promise<GraphEinstellungen> {
-  return getMeta<GraphEinstellungen>('graph', { clientId: '', tenant: 'common', ordner: 'PM-App/sync' });
+  // Standard: App-Registrierung "PM Energieberatung" (Entra, nur persönliche Microsoft-Konten), Client-ID ist kein Geheimnis.
+  return getMeta<GraphEinstellungen>('graph', { clientId: '825103a2-0594-401b-9039-0a199a2831b7', tenant: 'consumers', ordner: 'PM-App/sync' });
 }
 
 export async function geraeteName(): Promise<string> {

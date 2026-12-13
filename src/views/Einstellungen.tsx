@@ -20,7 +20,7 @@ export function Einstellungen() {
   const [geraet, setGeraet] = useState('');
   const [name, setName] = useState('');
   const [ordner, setOrdner] = useState<string>('');
-  const [graph, setGraph] = useState<GraphEinstellungen>({ clientId: '', tenant: 'common', ordner: 'PM-App/sync' });
+  const [graph, setGraph] = useState<GraphEinstellungen>({ clientId: '825103a2-0594-401b-9039-0a199a2831b7', tenant: 'consumers', ordner: 'PM-App/sync' });
   const [konto, setKonto] = useState<string>('');
   const [status, setStatus] = useState<SyncStatus>(syncStatus.aktuell);
 
